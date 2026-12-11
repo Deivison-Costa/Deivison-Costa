@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Deivison</h1>
 
 <p align="center">
-  <img src="./assets/typing.svg" alt="Computer Engineer from Brazil · I make plants get watered by code" />
+  <img src="./.github/assets/typing.svg" alt="Computer Engineer from Brazil · I make plants get watered by code" />
 </p>
 
 I graduated in Computer Engineering in 2025, and the project that took over my life was an **irrigation system that runs on its own**: firmware in C on the board, a Laravel app to manage the zones, and a TypeScript front end to see what's going on. It started as my final project and I never really stopped working on it.
