@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="300" viewBox="0 0 440 300" role="img" aria-labelledby="title desc">
+<title id="title">ESP32 serial monitor</title>
+<desc id="desc">The irrigation station boots, joins Wi-Fi, opens a TLS connection to the MQTT broker, reads its sensors and publishes the telemetry.</desc>
+<style>
+.t{font:400 12.5px 'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;white-space:pre}
+.title{font:500 12px 'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;fill:#565f89}
+.l0{animation:l0 13.0s infinite}@keyframes l0{0%,17.69%{opacity:0}18.09%,93%{opacity:1}97%,100%{opacity:0}}.l1{animation:l1 13.0s infinite}@keyframes l1{0%,22.46%{opacity:0}22.86%,93%{opacity:1}97%,100%{opacity:0}}.l2{animation:l2 13.0s infinite}@keyframes l2{0%,27.23%{opacity:0}27.63%,93%{opacity:1}97%,100%{opacity:0}}.l3{animation:l3 13.0s infinite}@keyframes l3{0%,32.00%{opacity:0}32.40%,93%{opacity:1}97%,100%{opacity:0}}.l4{animation:l4 13.0s infinite}@keyframes l4{0%,36.77%{opacity:0}37.17%,93%{opacity:1}97%,100%{opacity:0}}.l5{animation:l5 13.0s infinite}@keyframes l5{0%,41.54%{opacity:0}41.94%,93%{opacity:1}97%,100%{opacity:0}}.l6{animation:l6 13.0s infinite}@keyframes l6{0%,46.31%{opacity:0}46.71%,93%{opacity:1}97%,100%{opacity:0}}.l7{animation:l7 13.0s infinite}@keyframes l7{0%,51.08%{opacity:0}51.48%,93%{opacity:1}97%,100%{opacity:0}}.cur{animation:cur 13.0s steps(1) infinite}@keyframes cur{0%,55.8%{opacity:0}55.9%,59.8%,67.8%,75.8%{opacity:1}57.8%,63.8%,71.8%,96%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@media (prefers-reduced-motion:reduce){[class^=l]{opacity:1}}
+</style>
+<defs><clipPath id="typed"><rect x="34" y="58" height="22" width="0">
+<animate attributeName="width" dur="13.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0192;0.0224;0.0256;0.0288;0.0321;0.0353;0.0385;0.0417;0.0449;0.0481;0.0513;0.0545;0.0577;0.0609;0.0641;0.0673;0.0705;0.0737;0.0769;0.0801;0.0833;0.0865;0.0897;0.0929;0.0962;0.0994;0.1026;0.1058;0.1090;0.1122;0.1154;0.1186;0.1218;0.1250;0.1282;0.1314;0.1346;0.9700;1" values="0;0.0;7.5;15.1;22.6;30.2;37.8;45.3;52.9;60.4;68.0;75.5;83.0;90.6;98.1;105.7;113.2;120.8;128.3;135.9;143.4;151.0;158.5;166.1;173.7;181.2;188.8;196.3;203.8;211.4;218.9;226.5;234.0;241.6;249.2;256.7;264.2;271.8;271.8;0"/>
+</rect></clipPath></defs>
+<rect x=".5" y=".5" width="439" height="299" rx="12" fill="#16161e" stroke="#292e42"/>
+<path d="M.5,36 V12.5 a12,12 0 0 1 12,-12 H427.5 a12,12 0 0 1 12,12 V36z" fill="#1f2335"/>
+<line x1="0" y1="36.5" x2="440" y2="36.5" stroke="#292e42"/>
+<circle cx="22" cy="18" r="6" fill="#f7768e"/><circle cx="42" cy="18" r="6" fill="#e0af68"/><circle cx="62" cy="18" r="6" fill="#9ece6a"/>
+<text x="232" y="22" text-anchor="middle" class="title">irrigation-station — idf.py monitor</text>
+<text x="20" y="70" class="t" fill="#9ece6a">$</text>
+<text x="34" y="70" class="t" fill="#c0caf5" clip-path="url(#typed)">idf.py -p /dev/ttyUSB0 flash monitor</text>
+<text x="20" y="92" class="l0 t"><tspan fill="#9ece6a">I (312)</tspan><tspan fill="#7aa2f7"> wifi:</tspan><tspan fill="#c0caf5"> connected, rssi -58 dBm</tspan></text><text x="20" y="114" class="l1 t"><tspan fill="#9ece6a">I (845)</tspan><tspan fill="#7aa2f7"> mqtt:</tspan><tspan fill="#c0caf5"> tls handshake ok</tspan></text><text x="20" y="136" class="l2 t"><tspan fill="#9ece6a">I (902)</tspan><tspan fill="#7aa2f7"> dht22:</tspan><tspan fill="#c0caf5"> 27.4 °C, 61 %RH</tspan></text><text x="20" y="158" class="l3 t"><tspan fill="#9ece6a">I (911)</tspan><tspan fill="#7aa2f7"> bh1750:</tspan><tspan fill="#c0caf5"> 18240 lx</tspan></text><text x="20" y="180" class="l4 t"><tspan fill="#9ece6a">I (918)</tspan><tspan fill="#7aa2f7"> bmp280:</tspan><tspan fill="#c0caf5"> 948.2 hPa</tspan></text><text x="20" y="202" class="l5 t"><tspan fill="#9ece6a">I (930)</tspan><tspan fill="#7aa2f7"> wind:</tspan><tspan fill="#c0caf5"> 3.6 m/s over modbus</tspan></text><text x="20" y="224" class="l6 t"><tspan fill="#e0af68">W (941)</tspan><tspan fill="#7aa2f7"> gps:</tspan><tspan fill="#e0af68"> no fix yet, retrying</tspan></text><text x="20" y="246" class="l7 t"><tspan fill="#9ece6a">I (955)</tspan><tspan fill="#7aa2f7"> mqtt:</tspan><tspan fill="#c0caf5"> published station/telemetry</tspan></text>
+<rect class="cur" x="20" y="256" width="8" height="15" fill="#7aa2f7"/>
+</svg>

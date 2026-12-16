@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120" role="img" aria-label="Water waves">
+<style>
+.w1{animation:slide 14s linear infinite}
+.w2{animation:slide 9s linear infinite reverse}
+.w3{animation:slide 6s linear infinite}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-1000px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7dcfff"/><stop offset="1" stop-color="#7aa2f7"/></linearGradient></defs>
+<path class="w1" d="M0,54 Q250,28 500,54 T1000,54 T1500,54 T2000,54 V120 H0z" fill="#bb9af7" opacity=".22"/>
+<path class="w2" d="M0,68 Q250,48 500,68 T1000,68 T1500,68 T2000,68 V120 H0z" fill="#7aa2f7" opacity=".32"/>
+<path class="w3" d="M0,84 Q250,70 500,84 T1000,84 T1500,84 T2000,84 V120 H0z" fill="url(#f)" opacity=".55"/>
+</svg>
